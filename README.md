@@ -1,6 +1,6 @@
 ### Hi, I'm Mehdi 👋
 
-Modern Workplace consultant (freelance, France). 9 years in IT, the last 6 on **Microsoft Intune** and **SCCM** in large environments, from design (HLD, LLD) to deployment and run.
+Modern Workplace consultant (freelance, France). 9 years in IT, from design (HLD, LLD) to deployment and run.
 
 I write practical guides and free tools on **[mehdifatouaki.com](https://mehdifatouaki.com)**.
 
