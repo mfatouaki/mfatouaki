@@ -6,4 +6,4 @@ I write practical guides and free tools on **[mehdifatouaki.com](https://mehdifa
 
 **Topics:** Intune · Autopilot · Entra ID · SCCM / ConfigMgr · Defender for Endpoint · Purview · PowerShell · Microsoft Graph
 
-[Website](https://mehdifatouaki.com) · [LinkedIn](https://www.linkedin.com/in/mehdif/)
+[Website](https://mehdifatouaki.com) · [LinkedIn](https://www.linkedin.com/in/mehdi-fatouaki/)
